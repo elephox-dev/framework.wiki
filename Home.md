@@ -4,6 +4,5 @@ In the future, this wiki will hopefully contain sufficient information about mai
 
 ## Starting points
 
-- [Workflow](workflow.md): Managing issues and pull requests
-- [Releases](releases.md): Creating new framework releases
-
+- [Workflow](Workflow): Managing issues and pull requests
+- [Releases](Releases): Creating new framework releases
