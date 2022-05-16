@@ -11,7 +11,7 @@ Every new issue should ideally have:
 - a descriptive title
 - a short description with links to references or specifications (for features)/reproduction code (for bugs) or whatever else helps others understand what the issues tries to address
 - one or more labels to group it together with similar issues
-- been assigned to a project (see [GitHub Projects](Workflow#GitHub%20Projects))
+- been assigned to a project (see [GitHub Projects](Workflow#github-projects))
 
 # Releasing new versions
 
