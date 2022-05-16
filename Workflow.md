@@ -1,6 +1,4 @@
-# Workflow
-
-## Creating new issues
+# Creating new issues
 
 Issues are created using [GitHub's issue system](https://github.com/elephox-dev/framework/issues).
 
